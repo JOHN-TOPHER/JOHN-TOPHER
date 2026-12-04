@@ -8,10 +8,6 @@
 
 <br/>
 
-<img src="./assets/profile.png" width="260" alt="John Christopher Dela Cruz" />
-
-<br/>
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2c5364?style=for-the-badge&logo=vercel&logoColor=white)](https://topher-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnchrostopher007@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=JOHN-TOPHER&style=for-the-badge&color=203a43&label=PROFILE+VIEWS)
@@ -36,13 +32,11 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/medizen.png" height="220" alt="Medizen Health &amp; Wellness" />
 <h3>Medizen Health &amp; Wellness</h3>
 <p>Hospital management system: patients, doctors, wards, appointments, billing and audit logs.</p>
 <p><code>PHP</code> <code>MySQL</code> <code>Dashboard</code></p>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="./assets/esp32.jpg" height="220" alt="ESP32 Wi-Fi Security Tool" />
 <h3>ESP32 Wi-Fi Security Tool</h3>
 <p>Handheld touch-screen board for learning how Wi-Fi attacks work, tested only on my own network.</p>
 <p><code>ESP32</code> <code>C++</code> <code>Cybersecurity</code></p>
@@ -50,13 +44,11 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/button-quest.jpg" height="220" alt="Button Quest" />
 <h3>Button Quest</h3>
 <p>Find-the-correct-button game with rounds, lives, a timer and a high score.</p>
 <p><code>Java</code> <code>Swing</code> <code>Game</code></p>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="./assets/street-light.jpg" height="220" alt="Smart Street Light Diorama" />
 <h3>Smart Street Light Diorama</h3>
 <p>Miniature house and park with working street lamps driven by a breadboard circuit.</p>
 <p><code>Electronics</code> <code>Breadboard</code> <code>Model</code></p>
