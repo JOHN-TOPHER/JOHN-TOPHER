@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=John%20Topher%20Dela%20Cruz&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=BSIT%20Student%20%7C%20IoT%20%7C%20Web%20Development&descAlignY=57&descSize=17" width="100%" alt="John Christopher Dela Cruz: BSIT Student, IoT and Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=John%20Topher%20Dela%20Cruz&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=BSIT%20Student%20%7C%20IoT%20%7C%20Web%20Development&descAlignY=57&descSize=17" width="100%" alt="John Christopher Dela Cruz: BSIT Student, IoT and Junior Developer" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=90&duration=4008&pause=1000&color=BC1DF7&width=1200&height=129&lines=HELLO;I'M+TOPHE;A+2ND+YEAR+BSIT%2C;JUNIOR+DEVELOPER%2C;IoT+ENTHUSIAST%2C;GRAPHIC+DESIGNER;DICT+SPARK+GRAD;LAUFEY+LISTENER)](https://git.io/typing-svg)
 
@@ -14,7 +14,7 @@
 
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
 <img align="right" src="./assets/portrait.jpg" width="280" alt="Topher at a canal-side mall at night" />
 
@@ -45,7 +45,7 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 
 </div>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
