@@ -27,41 +27,6 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 
 <br clear="right"/>
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>Medizen Health &amp; Wellness</h3>
-<p>Hospital management system: patients, doctors, wards, appointments, billing and audit logs.</p>
-<p><code>PHP</code> <code>MySQL</code> <code>Dashboard</code></p>
-</td>
-<td width="50%" align="center" valign="top">
-<h3>ESP32 Wi-Fi Security Tool</h3>
-<p>Handheld touch-screen board for learning how Wi-Fi attacks work, tested only on my own network.</p>
-<p><code>ESP32</code> <code>C++</code> <code>Cybersecurity</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>Button Quest</h3>
-<p>Find-the-correct-button game with rounds, lives, a timer and a high score.</p>
-<p><code>Java</code> <code>Swing</code> <code>Game</code></p>
-</td>
-<td width="50%" align="center" valign="top">
-<h3>Smart Street Light Diorama</h3>
-<p>Miniature house and park with working street lamps driven by a breadboard circuit.</p>
-<p><code>Electronics</code> <code>Breadboard</code> <code>Model</code></p>
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**[See all projects on my portfolio →](https://topher-portfolio.vercel.app)**
-
-</div>
-
 ## 🛠️ Tech Stack
 
 <div align="center">
