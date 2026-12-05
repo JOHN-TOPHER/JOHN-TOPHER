@@ -63,7 +63,7 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 
 ### Thanks for visiting! Let's build something together.
 
-<img src = "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXhleWdjbTVxbmYxZmdmYzE0MHg2MG5xczdmNDBvZjBqZWVzd3N4bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3fNmJ20ErpkjK/giphy.gif" width="100%" />
+<img src="https://media1.tenor.com/m/9Um_IiUQmxsAAAAC/sasuke-uchiha.gif" width="100%" alt="Sasuke Uchiha Rinnegan" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
 
