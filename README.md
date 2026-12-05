@@ -60,7 +60,7 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 
 ### Thanks for visiting! Let's build something together.
 
-<img src="https://media1.tenor.com/m/9Um_IiUQmxsAAAAC/sasuke-uchiha.gif" width="100%" height="90" alt="Sasuke Uchiha Rinnegan" />
+<img src="https://media1.tenor.com/m/9Um_IiUQmxsAAAAC/sasuke-uchiha.gif" width="100%" height="200" alt="Sasuke Uchiha Rinnegan" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
 
