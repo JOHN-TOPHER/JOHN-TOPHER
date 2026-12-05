@@ -49,11 +49,8 @@ I'm a 2nd Year BSIT student passionate about technology, innovation, and creativ
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JOHN-TOPHER&theme=tokyonight" width="100%" alt="GitHub profile summary" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JOHN-TOPHER&theme=tokyonight" height="170" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JOHN-TOPHER&theme=tokyonight" height="170" alt="Top languages by repository" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JOHN-TOPHER&theme=tokyonight" height="170" alt="Top languages by commit" />
 
 <img src="https://streak-stats.demolab.com?user=JOHN-TOPHER&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
